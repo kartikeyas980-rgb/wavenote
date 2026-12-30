@@ -1,16 +1,30 @@
-# React + Vite
+# WaveNote AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end prototype of an audio annotation workspace: organise audio into projects, mark regions on a timeline, and attach labels and notes to them.
 
-Currently, two official plugins are available:
+## What works
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Sign up and log in, with data kept in the browser
+- Create projects and upload audio files
+- Select regions on the timeline and save them with a title and label
+- Add notes and labels to regions
+- A library view of files, regions, notes and labels
 
-## React Compiler
+## What is simulated
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This is a UI prototype with no backend or model behind it.
 
-## Expanding the ESLint configuration
+- The AI assistant returns pre-written replies
+- The waveform is a generated placeholder and does not reflect the uploaded audio
+- Accounts and data live in `localStorage`, including passwords in plain text, so do not use a real password
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+React 19, Vite, Tailwind CSS 4, React Router and Lucide icons.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
